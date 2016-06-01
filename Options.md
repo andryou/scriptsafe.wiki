@@ -52,7 +52,7 @@
 
 * You are able to add domains/expressions in this section
 * You also have the options to clear lists and/or bulk import a line-separated list of domains
-* [**More info on domain lists here**](../Domain-Lists).
+* [**More info on domain lists here**](./Domain-Lists).
 
 ## Import / Export Settings + Lists
 
