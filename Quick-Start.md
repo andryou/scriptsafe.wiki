@@ -15,8 +15,8 @@
 You can access the panel by clicking on the ScriptSafe icon in your toolbar (which will vary based on the blocking status) (mentioned in step #5 above).
 
 * **Tab actions** - found on the right-hand side of the panel
-* **Blocked Resources** - resources that were blocked by ScriptSafe from being loaded/referenced
-* **Allowed Resources** - resources that were allowed by ScriptSafe from being loaded/referenced
+* **Blocked/Allowed Resources** - resources that were allowed/blocked by ScriptSafe from being loaded
+  * You can hover over each domain to see the type and full addresses of resources
 * If default mode is **"Block"**: **Allow All Blocked for Session** - temporarily *allow* all *blocked* resources
 * If default mode is **"Allow"**: **Block All Allowed for Session** - temporarily *block* all *allowed* resources
 * **Revoke All Temporary Permissions** - clear out all temporary permissions for all tabs
