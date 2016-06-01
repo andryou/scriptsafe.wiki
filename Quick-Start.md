@@ -6,9 +6,7 @@
 1. Click on the green "Allow" button to allow the youtube.com (or the "Temp." button to temporarily allow it)
 1. The tab will refresh but the video still doesn't play. Click on the now green checkmark icon and you'll see **s.ytimg.com** is blocked. Click on the "Allow" button to whitelist it (or the "Temp." button to temporarily allow it).
 1. The tab will refresh and the video should now start playing!
-1. Feel free to click on the "Options" link at the bottom of the panel to access ScriptSafe's options page.
-
-More information on ScriptSafe and how it works (in technical detail) will live here. Stay tuned for updates.
+1. Feel free to click on the "Options" link at the bottom of the panel to access ScriptSafe's options page. [More info on the Options page here](../Options).
 
 ## Info on the Tab Icon variations
 
