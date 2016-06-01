@@ -17,7 +17,7 @@ If two or more conflicting rules exist for the same domain in the whitelist **an
 Some technical details follow (regular expressions). Read through the examples section for more clarity.
 
 * The "www." prefix is automatically handled (e.g. if **domain.com** is whitelisted, **www.domain.com** is inherently whitelisted)
-* **\*\*.** is replaced with: **(?:.+\.|^)** <= matching everything up until the specified domain (e.g. **\*\*.domain.com** => **(?:.+\.|^)domain\.com**)
+* **\*\*.** is replaced with: **(?:.+\\.|^)** <= matching everything up until the specified domain (e.g. **\*\*.domain.com** => **(?:.+\\.|^)domain\.com**)
 * \* is replaced with: **[^.]+** <= matching any characters that are not a period
 * **?** is replaced with: **.** <= matches any single character
 * IPv6 URLs must include square brackets (e.g. **[2001:4860:0:2001::68]**)
