@@ -10,10 +10,23 @@
 1. The tab will refresh and the video should now start playing!
 1. Feel free to click on the "Options" link at the bottom of the panel to access ScriptSafe's options page. [**More info on the Options page here**](../Options).
 
+## The ScriptSafe Panel
+
+You can access the panel by clicking on the ScriptSafe icon in your toolbar (which will vary based on the blocking status) (mentioned in step #5 above).
+
+* **Tab actions** - found on the right-hand side of the panel
+* **Blocked Resources** - resources that were blocked by ScriptSafe from being loaded/referenced
+* **Allowed Resources** - resources that were allowed by ScriptSafe from being loaded/referenced
+* If default mode is **"Block"**: **Allow All Blocked for Session** - temporarily *allow* all *blocked* resources
+* If default mode is **"Allow"**: **Block All Allowed for Session** - temporarily *block* all *allowed* resources
+* **Revoke All Temporary Permissions** - clear out all temporary permissions for all tabs
+
+At the bottom of the panel you can access the ScriptSafe Options page, documentation, and the Chrome Web Store link.
+
 ## Info on the Tab Icon variations
 
-* **Red with a Prohibited icon** - your current mode is block and the tab domain is not included in any list, or the domain is blacklisted
-* **Green with Checkmark** - your current mode is allow and the tab domain is not included in any list, or the domain is whitelisted
+* **Red with a Deny icon** - the domain is blacklisted or your current mode is **Block** and the tab domain is not included in any list
+* **Green with Checkmark** - the domain is whitelisted or your current mode is **Allow** and the tab domain is not included in any list
 * **Blue with Exclamation Mark** - either the tab domain or a resource loaded in the tab has been temporarily whitelisted/blocked
 
 ## Info on the Domain Options
