@@ -27,7 +27,7 @@ Some technical details on ScriptSafe follow (regular expressions). Read through 
 * **cat.com** - matches **cat.com** and **www.cat.com**
 * **cat?.com** - matches **cats.com**, **cats.com**, and even **cat5.com**
 * **cat*.com** - matches **cats.com**, **catalogue.com**, and even **catsareawesome.com**
-* **\*.cat.com** matches **www.cat.com**, **123.cat.com**, but *not* **cat.com** or **two.subdomains.cat.com**
+* **\*.cat.com** matches **www.cat.com**, **123.cat.com**, but *not* **cat.com** or **ooo.a.cat.com**
 * **cat?.c?** matches **cats.ca**, **cats.co**, **cat5.ch**
 * **?at*.c*** matches **catsssssssss.ca**, **catatonic.com**, **catering.com**, but not **cats.co.uk**
 * **\*\*.cat.com** - matches **cat.com**, **hello.cat.com**, **wheres.the.cat.com**, and even **this.is.a.cat.com**
