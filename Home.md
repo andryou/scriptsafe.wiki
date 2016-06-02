@@ -2,6 +2,8 @@
 
 A Chrome extension that gives users control of the web and more secure browsing while emphasizing simplicity and intuitiveness.
 
+**https://chrome.google.com/webstore/detail/scriptsafe/oiigbmnaadbkfbmpbfijlflahbdbdgdf**
+
 ## Learn More
 
 * [**Getting Started**](./Quick-Start) - learn how to install and use the basics of ScriptSafe
