@@ -321,6 +321,3 @@ v1.0.0.0-1.0.0.2 - Friday, August 5, 2011
 
 v0.0.1-0.0.5 - Wednesday, August 3, 2011
 - first couple of "beta" releases
-// ]]></script>
-
-v1.0.6.2 - Saturday, February 18, 2012- fall-back to previous blocking methods implemented =&gt; no more requirement to be using Chrome v17 *nod to the KNOS Project*. Don't worry, the new reliable blocking features using the new APIs will still work, if supported!- addresses issues 64, 66, 72, and 73- able to set custom referrer values now- added FAQs link to tab popup- minor tweaks to Options page and tab popup- please check out the updated FAQs page to see if it answers any questions you may have :) (especially playing nicely with other extensions) =&gt; http://code.google.com/p/scriptno/wiki/FrequentlyAskedQuestions
