@@ -13,7 +13,8 @@
 	* **Control All Requests**
 * **Show Sync Notification** - control if a notification is shown when settings synced **to** your Google Account *(default: enabled)*
 * **Show Import Sync Notification** - control if a notification is shown when settings synced **from** your Google Account *(default: enabled)*
-* **Show Update Popup** - control if an update changelog is opened when ScriptSafe is updated *(default: enabled)*
+* **Show Update Notification** - control if an update notification is shown when an update for ScriptSafe is available *(default: enabled)*
+* **Show Changelog on Update** - control if an update changelog is opened when ScriptSafe is updated *(default: enabled)*
 
 ## Privacy Settings
 
