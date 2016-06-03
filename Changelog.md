@@ -38,7 +38,7 @@
  	<li>more reliable blocking of inline scripts (<a href="https://code.google.com/p/scriptno/issues/detail?id=161" target="_blank">issue #161</a>)</li>
  	<li>removed two sites from the unwanted content providers list (passport.baidu.com and rottentomatoes.com) (<a href="https://code.google.com/p/scriptno/issues/detail?id=96" target="_blank">issue #96</a>)</li>
  	<li>fixed "Disable" bug (<a href="https://code.google.com/p/scriptno/issues/detail?id=112" target="_blank">issue #112</a>)</li>
- 	<li>there were some syncing bugs that caused whitelists/blacklists to be cleared, which all should be fixed in this version (v1.0.6.11). Whitelist/blacklist syncing was a dream of mine for this extension and I was admittedly too eager to share it with you when I had it working. I have included a button in the Options page to hopefully restore your whitelist/blacklist; it has worked for a few users, but I cannot guarantee it will work in every case. <b>I apologize immensely if you had your whitelist/blacklist deleted.</b></li>
+ 	<li>there were some syncing bugs that caused whitelists/blacklists to be cleared, which all should be fixed in this version (v1.0.6.11). Whitelist/blacklist syncing was a dream of mine for this extension and I was admittedly too eager to share it with you when I had it working. I have included a button in the Options page to hopefully restore your whitelist/blacklist; it has worked for a few users, but I cannot guarantee it will work in every case.</li>
 </ul>
 </li>
  	<li>v1.0.6.10: made syncing more robust (tested extensively between my two PCs); added an option to be notified when settings are synced <b>from</b> your Google account; tweaked popup widget "Clear" button behaviour; fixed minor bug in Options page (when removing a domain from a whitelist/blacklist)</li>
@@ -81,7 +81,6 @@ v1.0.6.2 - Saturday, February 18, 2012
 - able to set custom referrer values now
 - added FAQs link to tab popup
 - minor tweaks to Options page and tab popup
-- please check out the updated FAQs page to see if it answers any questions you may have :) (especially playing nicely with other extensions) =&gt; http://code.google.com/p/scriptno/wiki/FrequentlyAskedQuestions
 
 v1.0.6.1 - changelog missing...
 
