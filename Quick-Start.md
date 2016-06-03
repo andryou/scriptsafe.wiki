@@ -19,7 +19,8 @@ You can access the panel by clicking on the ScriptSafe icon in your toolbar (whi
   * You can hover over each domain to see the type and full addresses of resources
 * If default mode is **"Block"**: **Allow All Blocked for Session** - temporarily *allow* all *blocked* resources
 * If default mode is **"Allow"**: **Block All Allowed for Session** - temporarily *block* all *allowed* resources
-* **Revoke All Temporary Permissions** - clear out all temporary permissions for all tabs
+* **Revoke Page Temp. Permissions** - clear out all temporary permissions for the current tab
+* **Revoke All Temp.** - clear out all temporary permissions for all tabs
 
 At the bottom of the panel you can access the ScriptSafe Options page, documentation, and the Chrome Web Store link.
 
