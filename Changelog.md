@@ -1,6 +1,22 @@
 <h2>v1.0.7.x - "I Can't Believe It's Not Butter!"</h2>
 <ul>
- 	<li><b>v1.0.7.7</b> - added option to hide update notifications, fixed syncing, added hotkey support (temporarily allow/block resources for a tab (default: CTRL+SHIFT+S), clear temporary permissions for a tab (default: CTRL+SHIFT+R), and clear all temporary permissions (default: CTRL+SHIFT+Q) =&gt; to configure, go to Chrome Settings, Extensions, and at the bottom click on Keyboard Shortcuts), made revoking temp. permissions in the panel more granular (for current page OR entire session), updated unwanted content providers list</li>
+ 	<li><b>v1.0.7.7</b> - <ul>
+			<li>Added hotkey support (I have to admit, I'm in love with this feature):<ul>
+				<li><b>Temporarily allow/block all resources for a current tab <i>(default: CTRL+SHIFT+S)</i></b></li>
+				<li><b>Remove temporary permissions for a current tab <i>(default: CTRL+SHIFT+R)</i></b></li>
+				<li><b>Remove all temporary permissions <i>(default: CTRL+SHIFT+Q)</i></b></li>
+				<li>To set-up/configure the hotkeys: go to Chrome Settings, Extensions, and click on Keyboard Shortcuts at the bottom of the page</li></ul>
+			</li>
+			<li>Added option to hide update notifications (on this note, I will push updates less frequently due to feedback, my apologies)</li>
+			<li>Made revoking temporary permissions more granular (for current page OR entire session; previously it would clear the entire session's temporary permissions)</li>
+			<li>Improved panel appearance and behaviour</li>
+			<li>Reduced redundancies in the core logic (which should boost performance)</li>
+			<li>Improved whitelisting of unwanted domains when in "Relaxed" mode</li>
+			<li>Made "Respect Same-Domain" behaviour more secure; now requires you to allow/temporarily allow a blocked page in order for it to load same-domain elements</li>
+			<li>Fixed syncing</li>
+			<li>Updated unwanted content providers list</li>
+			<li><b><abbr title="Too long; didn't read">TL;DR</abbr>: added hotkeys, option to hide update messages, more secure, better looking and faster (with fixed syncing)</b></li>
+		</ul></li>
  	<li><b>v1.0.7.4-6</b> - noticeable performance increase, greatly reduced unwanted content providers false positives, improved ScriptSafe panel display, updated links to point to new documentation on Github (.5 = minor fixes for panel and trusting a domain; .6 = polished panel display)</li>
  	<li><b>v1.0.7.3</b> - tweaked panel behaviour and handling of scenarios (e.g. whitelisting a temp. allowed domain), added check in ScriptSafe panel if ScriptSafe auto-updated to alert user to refresh the tab</li>
  	<li><b>v1.0.7.2</b> - better blocking (whitelisted domain resources loaded on a blacklisted domain will be blocked), more overall performance improvements, reduced ScriptSafe panel code by almost 20% while further tweaking its performance, and addressed a sporadic bug where the panel occasionally wouldn't completely display</li>
