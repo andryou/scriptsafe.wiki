@@ -37,3 +37,25 @@ Set **Unwanted Content Mode** to **"Strict"**.
 ### I don't want to see social widgets/feed/etc.
 
 Enable the **Antisocial Mode** option.
+
+### How do I install the latest version?
+
+You'll always be able to see what the latest version is here: https://github.com/andryou/scriptsafe/releases
+Note: Legacy releases do not have WebRTC Protection and do not match the version on the Web Store.
+
+You have the option of:
+
+1. Waiting for the latest version to be published on the [Chrome Web Store](https://chrome.google.com/webstore/detail/scriptsafe/oiigbmnaadbkfbmpbfijlflahbdbdgdf) and automatically pushed to your machine
+2. Manually installing to the latest version
+
+If #2, please follow the below steps:
+
+1. Go to https://github.com/andryou/scriptsafe/releases and download the latest stable release (**the non-legacy one** if you want WebRTC Protection incorporated). If you want to help beta test or feel adventurous, you can download a ZIP of the latest and greatest code here: https://github.com/andryou/scriptsafe (click on **Clone or download** then **Download ZIP**)
+2. Extract the ZIP file to its own folder anywhere on your computer
+3. Copy and paste **chrome://extensions** into your browser address bar and press Enter
+  * Make sure you have either removed or disabled the Chrome Web Store version of ScriptSafe (ID: oiigbmnaadbkfbmpbfijlflahbdbdgdf)
+4. Enable "**Developer Mode**
+5. Click on **Load unpacked extension**, navigate to the folder you extracted ScriptSafe to in step #2 and click on OK
+6. (optional) Scroll down to ScriptSafe and enable "**Allow in incognito**"
+
+To update your local instance at any time, repeat the steps again but skip #4 and #6.
