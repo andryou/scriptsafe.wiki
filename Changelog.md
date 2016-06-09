@@ -1,5 +1,19 @@
 <h2>v1.0.7.x - "I Can't Believe It's Not Butter!"</h2>
 <ul>
+		<li><b>v1.0.7.9:</b><ul>
+			<li><strong>Announcement: <a href="https://github.com/andryou/scriptsafe/issues/29" target="_blank">changes to ScriptSafe updates</a></strong></li>
+			<li>Significant performance increase, due to improved list checking (how significant? <a href="https://github.com/andryou/scriptsafe/issues/15#issuecomment-224732853" target="_blank">Check it out!</a>)</li>
+			<li>Added new option: <b>Paranoia Mode</b> - block allowed domains on unknown tabs <i>(default: disabled)</i><ul>
+				<li>Feel free to enable this option for added security, and uncheck if you prefer to browse without it</li>
+				<li>This is disabled by default as it changes how ScriptSafe behaves up until now</li>
+				<li>I personally recommend enabling it</li>
+			</ul></li>
+			<li>Smart grouping of domains in the panel based on parent domain</li>
+			<li>Added support for recognizing and filtering new tab pages</li>
+			<li>Minor fixes to hotkey function, options page, and panel</li>
+			<li>Better distinction between webbugs and images</li>
+			<li>Updated unwanted content providers list</li>
+		</ul></li>
 		<li><b>v1.0.7.8</b> -<ul>
 			<li>Updated list searching to eliminate noticeable lag when browsing if you have a large whitelist/blacklist</li>
 			<li>Reverted update change to "Respect Same-Domain" behaviour; while I had good intentions, it required you to allow a page to load which would allow it globally</li>
