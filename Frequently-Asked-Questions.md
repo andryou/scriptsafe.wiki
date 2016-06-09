@@ -41,7 +41,8 @@ Enable the **Antisocial Mode** option.
 ### How do I install the latest version?
 
 You'll always be able to see what the latest version is here: https://github.com/andryou/scriptsafe/releases
-Note: Legacy releases do not have WebRTC Protection and do not match the version on the Web Store.
+
+Note: Legacy releases *do not have WebRTC Protection* and *do not match the version on the Web Store*. The official release is marked with a green **Latest Release** label.
 
 You have the option of:
 
