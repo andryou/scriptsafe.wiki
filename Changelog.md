@@ -1,6 +1,6 @@
 <h2>v1.0.7.x - "I Can't Believe It's Not Butter!"</h2>
 <ul>
-		<li><b>v1.0.7.9:</b><ul>
+		<li><b>v1.0.7.9 -</b><ul>
 			<li><strong>Announcement: <a href="https://github.com/andryou/scriptsafe/issues/29" target="_blank">changes to ScriptSafe updates</a></strong></li>
 			<li>Significant performance increase, due to improved list checking (how significant? <a href="https://github.com/andryou/scriptsafe/issues/15#issuecomment-224732853" target="_blank">Check it out!</a>)</li>
 			<li>Added new option: <b>Paranoia Mode</b> - block allowed domains on unknown tabs <i>(default: disabled)</i><ul>
