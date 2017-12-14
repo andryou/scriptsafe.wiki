@@ -13,3 +13,9 @@ oauth.accounts.firefox.com
 api.accounts.firefox.com
 
 addons.cdn.mozilla.net
+
+## Fingerprint Whitelist
+
+### Clipboard Interference
+
+addons.mozilla.org
