@@ -2,6 +2,7 @@
 * [facebook.com](facebook.com)
 * [github.com](github.com)
 * [google.com](google.com)
+* [mega.co.nz](mega.co.nz)
 * [namecheap.com](namecheap.com)
 * [protonmail.com](protonmail.com)
 * [reddit.com](reddit.com)
