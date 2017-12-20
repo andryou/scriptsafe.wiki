@@ -5,6 +5,7 @@ Documentation: **https://www.andryou.com/scriptsafe/**
 ## Config Sets
 
 * [addons.mozilla.org](addons.mozilla.org)
+* [ebay.ca](ebay.ca)
 * [facebook.com](facebook.com)
 * [github.com](github.com)
 * [google.com](google.com)
